@@ -144,3 +144,19 @@ Bestandsaufnahme per PowerShell, keine Funktionsabnahme. Vorhandene Ressourcen b
 - Forschungsziele für diese Ausstattung: DAW-Automatisierung und Austauschformate, MIDI-/Audio-Routing, Plugin-Host-Integration, vergleichende Synthese-/DSP-Experimente, algorithmische Komposition, Audioanalyse, Restaurierung, audiovisuelle Generierung, Echtzeit-Performance und reproduzierbare Offline-Renderings.
 
 Inventarstatus: Software-Registry, ausgewählte Plugin-Verzeichnisse, PnP-Geräte und PATH-Kommandos erfasst. Keine vollständige Plugin-, Lizenz-, Portable-Software-, Hardware- oder Laufzeitprüfung. macOS- und Linux-Laptop-Inventare stehen aus. Keine privaten Rohinventare, lokalen Benutzerpfade, Seriennummern, Lizenzschlüssel oder projektfremden Anwendungen veröffentlichen.
+
+
+### The Entire Universe of Sound: Forschungsmanifest
+
+Leitmotiv: Jedes denkbare Audio-Phänomen als Forschungsgegenstand, vom einzelnen Bit bis zur Symphonie, von der physikalischen Schwingung bis zur menschlichen Wahrnehmung. Audio als Input, Output, Information, Kunst, Mathematik und experimentelles Material. Möglichst alles selbst hören, verstehen, erzeugen, verändern, messen, vergleichen und dokumentieren.
+
+- Instrumente aller Kulturen und Epochen: akustisch, mechanisch, elektromechanisch, elektrisch, elektronisch, virtuell, selbstgebaut und experimentell.
+- Sampling, Resampling, Aufnahme, Mikrofonierung, Wandler, Quantisierung, Bit-Flipping, Bitcrushing, Dateninterpretation, Glitch, Sonifikation, Kodierung und Dekodierung.
+- Physik, Akustik, Schwingungen, Resonanz, Signaltheorie, Mathematik, Fourier-Analyse, Fraktale, Chaos, Stochastik, Psychoakustik und Hörwahrnehmung.
+- Modulare Systeme auf allen Ebenen: analoge und digitale Patches, virtuelle Module, Signalgraphen, Feedback, kombinierbare Algorithmen, Hardware und Software.
+- Gleichberechtigte Arbeitsweisen: händisch, per Instrument, visuell, textbasiert, per GUI/CLI/TUI/API, Live Coding, Prompting, klassische Algorithmen, generative KI, lokale und Cloud-Agenten, manuelle und automatisierte Experimente.
+- Drei vorhandene Rechner: Windows-Desktop, CachyOS-Laptop und macOS-Laptop. Native Audio-Ökosysteme und plattformübergreifende Verfahren erforschen; konkrete Laptop-Inventare und Funktionsprüfungen stehen aus.
+- Auch Infraschall, Ultraschall und nicht unmittelbar hörbare Daten untersuchen, mittels geeigneter Frequenztransposition oder Sonifikation bei sicheren Wiedergabepegeln hörbar machen. Keine gefährliche Schallbelastung.
+- Jede Erkenntnis möglichst in verknüpfbares, nachvollziehbares und ausführbares Wissen überführen. Eigene Hörbeispiele, Messungen, Code, Guides, Manuals, Prompts und Tests; keine Pflicht zur Automatisierung oder Monetarisierung.
+
+Unbegrenzter Forschungsgegenstand, begrenzte überprüfbare Arbeitspakete. Keine künstlichen Genregrenzen, keine verpflichtende Technologie, keine Behauptung vollständiger Abdeckung des Universums. Dieses Manifest beschreibt die langfristige Ambition, nicht den gegenwärtigen Implementierungsstand.
