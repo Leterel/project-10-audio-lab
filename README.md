@@ -65,3 +65,46 @@ importierten Unterprojekts bleibt unverändert; fremde Inhalte behalten ihre Bed
 Große Medien, Samples und generierte Dateien gehören nicht unkontrolliert in
 Git; siehe docs/STORAGE.md und npm run check:storage. Keine fremden Samples,
 Kontodaten, privaten Aufnahmen oder Zugangsdaten automatisch veröffentlichen.
+
+
+## Zukunftsvision und Forschungsbacklog (02.12.2026)
+
+**Status: Zukunftsnotizen, keine Implementierungszusage.**
+
+Audio Lab soll eine offene, genreübergreifende, plattformübergreifende Audio-Code-Werkstatt werden: ausführbares Wissen über Klang, Musik, Mathematik und kreative Systeme. Alles und nichts: Rhythmus, Struktur, Chaos, Zufall, Stille, Improvisation und bewusste Regelbrüche. Genres sind Tags und Referenzen, keine verpflichtenden Verzeichnisse. Keine künstliche Aufteilung in neue Repositories.
+
+### Kreative Richtung und erweiterbares Vokabular
+
+- Psytrance, Goa, Full-On, Progressive Trance, Minimal Techno, Acid, House, Eurodance, IDM, Glitch, Breakbeat, Jungle, DnB, Breakcore, Dubstep, UK Garage, Ambient, Dark Ambient, Drone, Industrial, Noise, Harsh Noise, Power Electronics, Chiptune, Demoscene, Jazz, Fusion, Free Jazz, Math Jazz, progressive Musik und experimentelle Klangkunst.
+- Polyrhythmik, Polymetrik, ungerade Takte, Tuplets, euklidische Rhythmen, Microtiming, alternative Skalen, Mikrotonalität, alternative Stimmungssysteme, Kontrapunkt, Atonalität, mathematische und generative Komposition.
+- Tracker, Sequencer, Pattern-Sprachen, Modularsynthese, additive/subtraktive Synthese, FM/AM/PM, Wavetable, Granular, Physical Modeling, Feedback, Filter, FFT, Faltung, Resampling, spektrale Verarbeitung, räumliches Audio, Psychoakustik.
+- MIDI, OSC, DTMF, akustische Modems, ggwave, Sonifikation, Synchronisation, Live Coding, Hardwaresteuerung, audiovisuelle Systeme und dynamische Spielmusik.
+- Referenzen: Psysex vs Rocky – Japanese Awa (2004), frühe Psytrance-Ästhetik, Stars of the Lid, experimentelle Industrial-/Noise-Ästhetik, Acid- und historische Synthesizerklänge. Referenzen analysieren, keine fremden Werke kopieren.
+- Forschungskeime: vier synchronisierte textbasierte Chiptune-Stimmen (Pulse/Pulse/Wave/Noise), deterministischer WAV-Export, akustische Daten als musikalisches Material, Vocal Ambient mit Drones und granularer Verarbeitung, synthetische Stimmen/Vocoder, Rolling Bass, mathematische Rhythmik, alternative Skalen, Feedback und Kontraste, MIDI-/DAW-Integration und reproduzierbare Hardware-Audio-Diagnose.
+- Bekannte Nutzerinteressen, verwandte KI-Entdeckungen und neue experimentelle Kombinationen getrennt kennzeichnen. Das Vokabular bleibt grundsätzlich offen.
+
+Künstlerische Freiheit, Originalität, Humor und Experimentierfreude haben ihren eigenen Wert. Nicht alles muss optimiert oder monetarisiert werden. Gescheiterte Experimente können Wissen liefern. Menschliche und KI-gestützte Kreativität ergänzen sich; technische Qualität und subjektive Kunstbewertung bleiben getrennt.
+
+### Wissens- und Entwicklungsfunnel (geplant)
+
+Discovery → Research → Documentation → Specification → Implementation → Validation → Review → Release. Rücksprünge, Verzweigungen, Kombinationen und verworfene Experimente sind zulässig.
+
+Einzelne Wörter, Referenzen und Prompts sollen in verknüpfte Wissenseinträge und kleine ausführbare Aufgaben überführt werden. Pro Konzept: stabile ID, Definition, Aliase, Tags, Beziehungen, Quellen/Lizenzen, Guide, Manual, Spezifikation, wiederverwendbare Prompts, Beispiele, Code, Tests, Plattformstatus, offene Fragen und Herkunft. Mensch und KI können Inhalte erstellen und verbessern. Ungeprüfte Behauptungen und Vorschläge ausdrücklich kennzeichnen.
+
+Eine gemeinsame Datenbasis soll später über GUI, CLI, TUI, Browser, API und natürliche Sprache nutzbar sein. Datenformat, Architektur und konkrete Interfaces bleiben offen. Bestehende Tracker-/Rastergarten-Funktionen und Tests erhalten; keine vorschnelle Umstrukturierung.
+
+### KPI-Ideen (geplant, keine aktuellen Messwerte)
+
+Erfasste, dokumentierte und validierte Konzepte; ausführbare Experimente; bestandene/fehlgeschlagene Tests; Reproduzierbarkeit; Dokumentationsgrad; Plattformkompatibilität; CPU/RAM, Latenz und Renderleistung; akzeptierte/abgelehnte Agentenänderungen und menschlicher Reviewaufwand. Keine Bewertung allein anhand der Anzahl generierter Codezeilen oder Dateien.
+
+### Plattformen und Agenten (geplant)
+
+Windows, Linux, macOS, Browser, Android, iOS und Embedded-Systeme (Raspberry Pi, Arduino) soweit technisch sinnvoll. Plattformen separat testen. Node-Kern weiterhin möglichst abhängigkeitsarm; weitere Sprachen und Werkzeuge (Python, Rust, C/C++, Faust, Sonic Pi, SuperCollider, Pure Data, Max/MSP, Strudel, TidalCycles, REAPER, DAWs) bedarfsbezogen ergänzen.
+
+Lokale KI-Agenten sollen nach manueller Aktivierung eigenständig begrenzte Aufgaben auswählen, recherchieren, dokumentieren, implementieren und testen. Kleine Arbeitspakete für begrenzte Modellkontexte, isolierte Workspaces, getrennte Branches, Checkpoints, tatsächliche Testergebnisse und Review. Cloud-Codex für komplexe Architektur, Integration und periodische Qualitätskontrolle. Verteilte Worker-Orchestrierung bleibt im separaten Repository `local-ai-infrastructure`; keine doppelte Infrastruktur. Kein autonomer Zugriff auf main, private Dateien, Zugangsdaten oder andere Projekte. Keine automatische Installation, keine unkontrollierten Downloads oder Veröffentlichungen. Lokale Worker und verteilte Ausführung sind noch nicht als produktionsfähig nachgewiesen.
+
+### Späterer Einstieg
+
+Zuerst vorhandene Architektur und Dokumentation prüfen, dann minimales Wissensschema, Agentenregeln, initialen Backlog und einen isolierten Pilotauftrag definieren. Erst nach Validierung schrittweise erweitern. Diese Notizen sind kein Auftrag zur sofortigen Umsetzung.
+
+Öffentliches Repository: nur projektbezogene, veröffentlichungsfähige Erkenntnisse übernehmen. Keine privaten Chatarchive, persönlichen Daten, fremden Aufnahmen, Zugangsdaten oder unkontrollierten großen Medien/Modellgewichte einchecken. Bestehende Lizenz- und Speicherregeln gelten weiterhin.
