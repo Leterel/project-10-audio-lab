@@ -108,3 +108,21 @@ Lokale KI-Agenten sollen nach manueller Aktivierung eigenständig begrenzte Aufg
 Zuerst vorhandene Architektur und Dokumentation prüfen, dann minimales Wissensschema, Agentenregeln, initialen Backlog und einen isolierten Pilotauftrag definieren. Erst nach Validierung schrittweise erweitern. Diese Notizen sind kein Auftrag zur sofortigen Umsetzung.
 
 Öffentliches Repository: nur projektbezogene, veröffentlichungsfähige Erkenntnisse übernehmen. Keine privaten Chatarchive, persönlichen Daten, fremden Aufnahmen, Zugangsdaten oder unkontrollierten großen Medien/Modellgewichte einchecken. Bestehende Lizenz- und Speicherregeln gelten weiterhin.
+
+
+### Universal Audio Lab: maximale langfristige Forschungsbreite
+
+Vorhandene persönliche Entwicklungsumgebung: ein Desktop-PC und zwei Laptops, Windows, macOS und Linux. Konkrete Gerätezuordnung, Hardwarefähigkeiten und Plattformtests separat inventarisieren. Weitere Plattformen und Geräte sind Forschungsziele, keine bereits vorhandene Ausstattung.
+
+Langfristiges Ziel: ein kontinuierlich wachsender Weltatlas des Audios. Möglichst sämtliche Musiktraditionen, Genres, Epochen, Kulturen, Instrumente, Tonsysteme, Rhythmen, Kompositionsverfahren, akustischen Phänomene, Audio-Technologien und historischen wie zukünftigen Werkzeuge erfassen. Auch außereuropäische Musik, mündliche Traditionen, experimentelle Musik, Sprache, Umweltklänge, Stille und nichtmusikalische Signale berücksichtigen. Keine abschließende Genre- oder Technologieliste.
+
+Die gesamte Signalkette erforschen:
+- Input: Mikrofone, Line-/Instrumenteneingänge, akustische Instrumente, Stimme, Field Recording, Kontaktmikrofone, Sensoren, MIDI, OSC, digitale Streams, Dateien, synthetische Signale, Daten und Sonifikation.
+- Verarbeitung: Akustik, Wandler, Sampling, Quantisierung, Clocking, Synchronisation, DSP, Synthese, Analyse, Transkription, Musiktheorie, Komposition, Arrangement, Mixing, Mastering, Restaurierung, räumliches Audio, Echtzeit- und Offline-Verarbeitung.
+- Output: Lautsprecher, Kopfhörer, Audiointerfaces, analoge und digitale Ausgänge, Dateien, Streams, Mehrkanalton, räumliche Wiedergabe, audiovisuelle Installationen, Live-Performance, Hardware- und Softwareinstrumente.
+- Schnittstellen und Ökosysteme: USB Audio, MIDI, Bluetooth Audio, S/PDIF, ADAT, AES3, Netzwerk-Audio, ASIO, WASAPI, Core Audio, ALSA, JACK, PipeWire, Web Audio, VST3, AU, CLAP, LV2, Audio-Codecs, Containerformate und historische Systeme.
+- Wissensatlas: Begriffe, Geschichte, Mathematik, Physik, technische Spezifikationen, Quellen, Lizenzbedingungen, Guides, Manuals, Prompts, Code, reproduzierbare Experimente und tatsächliche Testresultate.
+
+Erfassung und praktische Abdeckung unterscheiden: entdeckt, recherchiert, dokumentiert, implementiert, getestet, reproduziert, nicht verfügbar oder technisch nicht anwendbar. Fehlende Hardware, proprietäre Systeme, Kosten und Zugangsgrenzen transparent dokumentieren. Keine Kauf- oder Installationspflicht. Keine Behauptung vollständiger Weltabdeckung; der Forschungsraum ist offen und wächst fortlaufend.
+
+Maximale kreative und technische Ambition bei inkrementeller Umsetzung: alles erforschen, nichts künstlich ausschließen, aber nicht alles gleichzeitig bauen. Gehörschutz, sichere Wiedergabepegel, Datenschutz, Urheberrecht und überprüfbare Ergebnisse bleiben verbindlich.
