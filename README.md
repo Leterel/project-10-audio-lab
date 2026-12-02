@@ -126,3 +126,21 @@ Die gesamte Signalkette erforschen:
 Erfassung und praktische Abdeckung unterscheiden: entdeckt, recherchiert, dokumentiert, implementiert, getestet, reproduziert, nicht verfügbar oder technisch nicht anwendbar. Fehlende Hardware, proprietäre Systeme, Kosten und Zugangsgrenzen transparent dokumentieren. Keine Kauf- oder Installationspflicht. Keine Behauptung vollständiger Weltabdeckung; der Forschungsraum ist offen und wächst fortlaufend.
 
 Maximale kreative und technische Ambition bei inkrementeller Umsetzung: alles erforschen, nichts künstlich ausschließen, aber nicht alles gleichzeitig bauen. Gehörschutz, sichere Wiedergabepegel, Datenschutz, Urheberrecht und überprüfbare Ergebnisse bleiben verbindlich.
+
+
+### Vorhandene Windows-Referenzumgebung (Inventar 02.12.2026)
+
+Bestandsaufnahme per PowerShell, keine Funktionsabnahme. Vorhandene Ressourcen bevorzugt nutzen, bevor zusätzliche Software oder Hardware beschafft wird. Kommerzielle Werkzeuge sind optionale Referenz- und Testumgebungen, keine obligatorischen Abhängigkeiten.
+
+- Workstation: AMD Ryzen 9 5950X (16C/32T), 128 GiB RAM, RTX 3080, Windows 11 Pro; NVMe-, SATA- und USB-SSD-Speicher sowie zwei 16-TB-HDDs, insgesamt rund 64 TB nominelle Kapazität einschließlich USB-RAID.
+- DAWs und historische Musiksoftware: Ableton Live 12 Suite, Cubase 16, FL Studio 2026, Reason 14, REAPER 7, LMMS, Maschine 3, eJay Dance 7 und HipHop 6.
+- Modular, DSP und Live Coding: Max 9, VCV Rack 2 Pro, Reaktor 6, Sonic Pi 5, Reason Rack Plugin.
+- Synthese und Sampling: AudioRealism ABL2/ABL3, ADM, ReDominator; Native Instruments Absynth 5, FM8, Massive, Massive X, Battery 4, Kontakt 6/7/8; Steinberg HALion Sonic 7, Groove Agent SE 6, Padshop 2, Retrologue; Omnivocal, OsTIrus, AURA Access Virus Editor und Virus TI Software Suite.
+- Effekte, Analyse und Mastering: Audacity, iZotope RX 12, Ozone 11, SpectraLayers 12, PaulXStretch, Glitch2, Guitar Rig 5/7, Native Instruments Effekte, umfangreiche Plugin-Alliance-/Brainworx-Sammlung einschließlich Unfiltered Audio, ADPTR, AMEK, Bettermaker und Black Box Analog Design. VST3- und ältere DLL-Plugin-Dateien wurden gefunden; Host-Kompatibilität, Aktivierung und tatsächliche Funktion nicht geprüft.
+- Audio- und MIDI-Hardware: Focusrite Scarlett 2i2 4th Gen, Oxygen 49, NVIDIA HDMI-Audio, Focusrite-Ein- und Ausgänge; Bome Virtual MIDI, Windows MIDI Services (Preview), Voicemeeter, NVIDIA Broadcast, Audiomovers Inject. Focusrite-, Ableton-, FL-Studio-, Steinberg-ASIO-Treiber und FlexASIO registriert. Realtek Audio und Logitech C930e meldeten PnP-Fehler; keine Diagnose oder Änderung durchgeführt. Virus-TI-Hardware nicht durch diese PnP-Ausgabe bestätigt.
+- Audio-/Medienwerkzeuge: FFmpeg, FFprobe, SoX, SoX_ng, Chromaprint, vgmstream, MediaInfo, Mp3tag, MusicBrainz Picard, foobar2000, VLC, HandBrake, MKVToolNix, OBS, superwhisper.
+- Audiovisuelle Werkzeuge: Blender, Cinema 4D, After Effects, Premiere Pro, Kdenlive, GIMP, Inkscape, ImageMagick, Comfy Desktop.
+- Entwicklung: PowerShell 7.6.10, Git, GitHub CLI, Node.js 26, npm, Deno, Python 3.12/3.14, uv, CMake, Ninja, .NET SDKs, JDK 21, Visual Studio Community, VS Code, Android Platform Tools, Docker Desktop, WSL, VMware Workstation, ZeroTier, Codex, Claude Code, Cursor, Windsurf, Ollama, LM Studio, AnythingLLM.
+- Forschungsziele für diese Ausstattung: DAW-Automatisierung und Austauschformate, MIDI-/Audio-Routing, Plugin-Host-Integration, vergleichende Synthese-/DSP-Experimente, algorithmische Komposition, Audioanalyse, Restaurierung, audiovisuelle Generierung, Echtzeit-Performance und reproduzierbare Offline-Renderings.
+
+Inventarstatus: Software-Registry, ausgewählte Plugin-Verzeichnisse, PnP-Geräte und PATH-Kommandos erfasst. Keine vollständige Plugin-, Lizenz-, Portable-Software-, Hardware- oder Laufzeitprüfung. macOS- und Linux-Laptop-Inventare stehen aus. Keine privaten Rohinventare, lokalen Benutzerpfade, Seriennummern, Lizenzschlüssel oder projektfremden Anwendungen veröffentlichen.
