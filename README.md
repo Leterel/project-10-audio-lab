@@ -160,3 +160,15 @@ Leitmotiv: Jedes denkbare Audio-Phänomen als Forschungsgegenstand, vom einzelne
 - Jede Erkenntnis möglichst in verknüpfbares, nachvollziehbares und ausführbares Wissen überführen. Eigene Hörbeispiele, Messungen, Code, Guides, Manuals, Prompts und Tests; keine Pflicht zur Automatisierung oder Monetarisierung.
 
 Unbegrenzter Forschungsgegenstand, begrenzte überprüfbare Arbeitspakete. Keine künstlichen Genregrenzen, keine verpflichtende Technologie, keine Behauptung vollständiger Abdeckung des Universums. Dieses Manifest beschreibt die langfristige Ambition, nicht den gegenwärtigen Implementierungsstand.
+
+## Dokumentationsabgleich (12.12.2026)
+
+**Repository-Zweck:** Projekt 10 · Audio Lab — Offenes Forschungs- und Entwicklungslabor für Audio, Musiksoftware, DSP, Synthese, Sampling, generative Musik, Tracker, Chiptune, Demoscene, MIDI, Max/MSP, Arduino, Multimedia und Creative Coding.
+
+**Erfasste Sprachen:** JavaScript, HTML. Der Dateibaum enthält 34 Dateien. Dies ist eine Bestandsaufnahme, kein Build- oder Laufzeitnachweis.
+
+**Plattformen:** Die oben dokumentierten Ziele und Einschränkungen bleiben maßgeblich; keine pauschale Flutter-Migration oder zusätzliche Plattformfreigabe.
+
+**Website/Hosting:** Keine Homepage in den Repository-Metadaten eingetragen; bestehende Hosting-Angaben oben bleiben maßgeblich.
+
+**Audio Lab:** Browser-Mini-Tracker und Node.js-Renderer sind im Dateibaum vorhanden. Weitere DSP-, MIDI-, Max/MSP-, Arduino- und Creative-Coding-Experimente sind Laborziele; keine vollständige Integration oder aktuelle Funktionsabnahme behauptet.
